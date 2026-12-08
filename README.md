@@ -5,7 +5,7 @@ int main() {
     return !~-2;
 }
 ```
-The intended behaviour is:
+The intended behaviour of !~-2 is:
 ```
 -2 -> 11111110, ~11111110 -> 00000001, !00000001 = 0.
 ```  
